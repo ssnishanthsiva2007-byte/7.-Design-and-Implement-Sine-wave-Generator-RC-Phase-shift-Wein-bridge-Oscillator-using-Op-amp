@@ -62,20 +62,34 @@ Rf = 15K *2=30KΩ
 2.	Observe the output waveforms using a DSO.For obtaining sine wave adjust Rf.
 3.	Measure the output wave frequency and amplitude.
 
+**RC PHASE SHIFT OSCILLATOR:**
 
   **CIRCUIT DIAGRAM**
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/9ea9528e-c1a6-4a41-b9f6-74e009c80e9c" />
 
   **MODEL GRAPH:**
-
+<img width="1600" height="744" alt="image" src="https://github.com/user-attachments/assets/f7f5a36a-fe82-492c-804b-555cf732cc7e" />
 
   **TABULATION:**
- 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8da72329-100c-49c0-8998-adbed8c5ef5c" />
 
+ **GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/ffafa604-b922-4500-99f2-db9862a1dfda" />
 
+**WEIN BRIDGE OSCILLATOR:**
+  **CIRCUIT DIAGRAM**
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d62f1811-677a-4f05-8683-b03eb237dff9" />
+  **MODEL GRAPH:**
+
+<img width="1600" height="704" alt="image" src="https://github.com/user-attachments/assets/8f8f956d-3dab-4597-a96a-493e8146e537" />
+
+  **TABULATION:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e2ec47c8-d174-4e51-a883-0d03b3127697" />
+
+ **GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/4c9409e6-8582-43f4-a6a5-9aea5f608ec6" />
 
 **RESULT:**
 Thus a RC Phase Shift and Wien Bridge oscillators designed and tested using op-amp IC 741.
  
-
